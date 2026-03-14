@@ -37,7 +37,7 @@ export default function PrivacyPolicy() {
           <CardContent className="p-4 space-y-2">
             <h2 className="text-lg font-semibold tracking-tight">Introduction</h2>
             <p className="text-sm leading-relaxed text-muted-foreground">
-              CurioPay is committed to protecting your privacy. This Privacy Policy explains how we handle your data when you use our open-source budget tracking application.
+              FinGuide is committed to protecting your privacy. This Privacy Policy explains how we handle your data when you use our open-source budget tracking application.
             </p>
           </CardContent>
         </Card>
@@ -69,7 +69,7 @@ export default function PrivacyPolicy() {
           <CardContent className="p-4 space-y-2">
             <h2 className="text-lg font-semibold tracking-tight">Third-Party Services</h2>
             <p className="text-sm leading-relaxed text-muted-foreground">
-              When you use CurioPay with LLM providers (like Groq, Ollama, etc.), your data is subject to their respective privacy policies. We recommend reviewing their policies before use.
+              When you use FinGuide with LLM providers (like Groq, Ollama, etc.), your data is subject to their respective privacy policies. We recommend reviewing their policies before use.
             </p>
           </CardContent>
         </Card>

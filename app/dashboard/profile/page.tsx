@@ -22,7 +22,7 @@ import {
   CreditCard,
   AlertCircle,
   Camera,
-  DollarSign
+  IndianRupee
 } from "lucide-react";
 import ProfileSkeleton from './loading';
 import { cn } from "@/lib/utils";
@@ -86,14 +86,14 @@ export default function ProfilePage() {
   };
 
   const formatCurrency = (amount: number) => {
-    return new Intl.NumberFormat('en-US', {
+    return new Intl.NumberFormat('en-IN', {
       style: 'currency',
-      currency: profile?.preferences?.currency?.code || 'USD'
+      currency: profile?.preferences?.currency?.code || 'INR'
     }).format(amount);
   };
 
   const getTrackedSince = (date: string) => {
-    return new Date(date).toLocaleDateString('en-US', { 
+    return new Date(date).toLocaleDateString('en-IN', { 
       month: 'short',
       year: 'numeric'
     });
@@ -344,7 +344,7 @@ export default function ProfilePage() {
                     </div>
                     <div className="space-y-2">
                       <label className="text-sm font-medium flex items-center gap-2">
-                        <DollarSign className="w-4 h-4" />
+                        <IndianRupee className="w-4 h-4" />
                         Monthly Budget
                       </label>
                       <Input 

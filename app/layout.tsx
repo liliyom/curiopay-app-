@@ -18,14 +18,14 @@ const geistMono = localFont({
 });
 
 export const metadata: Metadata = {
-  title: "CurioPay - Personal Finance Management",
+  title: "FineGuide - Personal Finance Management",
   description:
-    "Master your money with CurioPay's AI-powered finance tools. Smart budgeting, expense tracking, and AI-assisted financial planning with LLM integration to help you achieve your financial goals.",
+    "Master your money with FineGuide's AI-powered finance tools. Smart budgeting, expense tracking, and AI-assisted financial planning with LLM integration to help you achieve your financial goals.",
   keywords:
     "personal finance, money management, budgeting, expense tracking, financial planning, AI finance, LLM integration, financial assistant",
   openGraph: {
-    title: "CurioPay - Personal Finance Management",
-    description: "Master your money with CurioPay's AI-powered finance tools",
+    title: "FinGuide - Personal Finance Management",
+    description: "Master your money with FineGuide's AI-powered finance tools",
     type: "website",
     locale: "en_US",
     url: "https://curiopay.vercel.app",

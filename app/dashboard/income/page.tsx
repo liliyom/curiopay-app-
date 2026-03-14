@@ -574,7 +574,7 @@ export default function IncomePage() {
                             </span>
                           </td>
                           <td className="w-[15%] px-6 py-4 text-success whitespace-nowrap">
-                            +${income.amount.toFixed(2)}
+                            +₹{income.amount.toFixed(2)}
                           </td>
                           <td className="w-[20%] px-6 py-4">
                             <span className="flex items-center gap-2">
@@ -697,7 +697,7 @@ export default function IncomePage() {
             {/* Footer */}
             <div className="flex flex-col sm:flex-row justify-between items-center mt-auto pt-4 gap-4 shrink-0">
               <p className="text-lg font-semibold order-2 sm:order-1">
-                Total Income: ${totalAmount.toFixed(2)}
+                Total Income: ₹{totalAmount.toFixed(2)}
               </p>
               <Button 
                 variant="outline" 

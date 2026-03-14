@@ -19,6 +19,7 @@ import {
   Car,
   Coffee,
   Gift,
+  PiggyBank, // Added for savings
   Smartphone,
   Download,
   CreditCard,
@@ -46,6 +47,7 @@ const ICONS = {
   Transport: <Car className="w-4 h-4" />,
   Entertainment: <Coffee className="w-4 h-4" />,
   Shopping: <Gift className="w-4 h-4" />,
+  Savings: <PiggyBank className="w-4 h-4" />,
   Other: <Smartphone className="w-4 h-4" />,
 };
 
@@ -397,6 +399,7 @@ export default function ExpensesPage() {
     { name: "Transport", icon: <Car className="w-4 h-4" /> },
     { name: "Entertainment", icon: <Coffee className="w-4 h-4" /> },
     { name: "Shopping", icon: <Gift className="w-4 h-4" /> },
+    { name: "Savings", icon: <PiggyBank className="w-4 h-4" /> },
     { name: "Other", icon: <Smartphone className="w-4 h-4" /> },
   ];
 
@@ -778,7 +781,7 @@ export default function ExpensesPage() {
                               </span>
                             </td>
                             <td className="w-[15%] px-6 py-4 whitespace-nowrap text-destructive">
-                              -${expense.amount.toFixed(2)}
+                              -₹{expense.amount.toFixed(2)}
                             </td>
                             <td className="w-[20%] px-6 py-4">
                               <span className="flex items-center gap-2">
@@ -814,7 +817,7 @@ export default function ExpensesPage() {
                           </div>
                         </div>
                         <span className="text-destructive font-semibold whitespace-nowrap ml-4">
-                          -${expense.amount.toFixed(2)}
+                          -₹{expense.amount.toFixed(2)}
                         </span>
                       </div>
                       <div className="flex flex-col gap-2 mt-3">
@@ -902,7 +905,7 @@ export default function ExpensesPage() {
 
               <div className="flex flex-col sm:flex-row justify-between items-center mt-auto pt-4 gap-4 shrink-0">
                 <p className="text-lg font-semibold order-2 sm:order-1">
-                  Total: ${totalAmount.toFixed(2)}
+                  Total: ₹{totalAmount.toFixed(2)}
                 </p>
                 <Button 
                   variant="outline" 

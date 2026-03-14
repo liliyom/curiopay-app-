@@ -23,7 +23,7 @@ import {
   AlertCircleIcon,
   TrendingUpIcon,
   TrendingDownIcon,
-  DollarSignIcon
+  IndianRupeeIcon
 } from "lucide-react";
 import { EmptyDashboard } from './empty-state';
 import { InsightsSection } from '@/components/insights';
@@ -130,7 +130,7 @@ const BudgetProgress = ({ spent, budget }: { spent: number; budget: number }) =>
             "ml-1 font-medium",
             isOverBudget ? 'text-destructive' : 'text-success'
           )}>
-            ${Math.abs(remaining).toLocaleString()}
+            ₹{Math.abs(remaining).toLocaleString()}
           </span>
         </span>
         <span className={cn(
@@ -182,7 +182,7 @@ const TransactionRow = ({ transaction }: {
             ? 'text-success dark:text-success'
             : 'text-destructive dark:text-destructive'
         }`}>
-          {isIncome ? '+' : '-'}${Math.abs(transaction.amount).toLocaleString()}
+          {isIncome ? '+' : '-'}₹{Math.abs(transaction.amount).toLocaleString()}
         </p>
         <p className="text-sm text-muted-foreground dark:text-muted-foreground">{transaction.date}</p>
       </div>
@@ -278,21 +278,21 @@ export default function BudgetDashboard() {
   const statCards = [
     { 
       title: 'Total Spent', 
-      value: `$${dashboardData?.stats.totalSpent.toLocaleString() || 0}`,
+      value: `₹${dashboardData?.stats.totalSpent.toLocaleString() || 0}`,
       change: dashboardData?.stats.changes.totalSpent || 0,
       icon: ShoppingBagIcon,
       description: 'Total expenses this month'
     },
     { 
       title: 'Monthly Income', 
-      value: `$${dashboardData?.stats.totalIncome.toLocaleString() || 0}`,
+      value: `₹${dashboardData?.stats.totalIncome.toLocaleString() || 0}`,
       icon: BriefcaseIcon,
       description: 'Total income this month'
     },
     { 
       title: 'Savings Rate', 
       value: `${savingsRate.toFixed(1)}%`,
-      icon: DollarSignIcon,
+      icon: IndianRupeeIcon,
       description: 'Percentage of income saved'
     }
   ];
@@ -312,8 +312,8 @@ export default function BudgetDashboard() {
           {/* Budget Progress */}
           <Card
             title="Monthly Budget"
-            description={`$${dashboardData?.stats.totalSpent.toLocaleString()} spent of $${dashboardData?.stats.monthlyBudget.toLocaleString()}`}
-            icon={DollarSignIcon}
+            description={`₹${dashboardData?.stats.totalSpent.toLocaleString()} spent of ₹${dashboardData?.stats.monthlyBudget.toLocaleString()}`}
+            icon={IndianRupeeIcon}
           >
             <BudgetProgress 
               spent={dashboardData?.stats.totalSpent || 0} 
@@ -379,14 +379,14 @@ export default function BudgetDashboard() {
                         <YAxis 
                           className="text-muted-foreground"
                           tick={{ fill: 'currentColor', fontSize: 12 }}
-                          tickFormatter={(value) => `$${value.toLocaleString()}`}
+                          tickFormatter={(value) => `₹${value.toLocaleString()}`}
                           axisLine={false}
                           tickLine={false}
                           dx={-10}
                         />
                         <Tooltip 
                           content={<ChartTooltipContent 
-                            formatter={(value) => `$${value.toLocaleString()}`}
+                            formatter={(value) => `₹${value.toLocaleString()}`}
                           />} 
                         />
                         <Area
@@ -436,7 +436,7 @@ export default function BudgetDashboard() {
                         </Pie>
                         <Tooltip 
                           content={<ChartTooltipContent 
-                            formatter={(value) => `$${value.toLocaleString()}`}
+                            formatter={(value) => `₹${value.toLocaleString()}`}
                           />} 
                         />
                         <Legend 
@@ -462,7 +462,7 @@ export default function BudgetDashboard() {
               <Card
                 title="Recent Transactions"
                 description="Your latest financial activities"
-                icon={DollarSignIcon}
+                icon={IndianRupeeIcon}
               >
                 <div className="mt-4 divide-y rounded-md border border-muted dark:border-gray-800 dark:divide-gray-800">
                   {dashboardData?.recentTransactions.map((transaction: any) => (

@@ -111,7 +111,7 @@ export default function SettingsPage() {
   const { data: session } = useSession();
   const [settings, setSettings] = useState<UserSettings>({
     preferences: {
-      currency: 'USD',
+      currency: 'INR',
       language: 'en',
       theme: theme,
       monthlyBudget: 0
@@ -467,20 +467,41 @@ export default function SettingsPage() {
   const handleSettingChange = async (updates: Partial<UserSettings>) => {
     setLoading(true);
     try {
-      const newSettings = { ...settings, ...updates };
+      // Validate monthlyBudget
+      if (updates.preferences?.monthlyBudget !== undefined && isNaN(updates.preferences.monthlyBudget)) {
+        throw new Error('Invalid monthly budget value');
+      }
+  
+      const newSettings = {
+        preferences: {
+          currency: updates.preferences?.currency || settings.preferences.currency,
+          language: updates.preferences?.language || settings.preferences.language,
+          theme: updates.preferences?.theme || settings.preferences.theme,
+          monthlyBudget: updates.preferences?.monthlyBudget || settings.preferences.monthlyBudget,
+        },
+        notifications: {
+          email: updates.notifications?.email || settings.notifications.email,
+          push: updates.notifications?.push || settings.notifications.push,
+          sms: updates.notifications?.sms || settings.notifications.sms,
+        },
+        emailVerified: settings.emailVerified,
+      };
+  
+      console.log("Sending payload:", newSettings); // Log the payload
+  
       const response = await fetch('/api/settings', {
         method: 'PUT',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(newSettings),
       });
-
+  
       if (!response.ok) throw new Error('Failed to update settings');
-      
+  
       // Update localStorage and state
       if (updates.preferences?.theme) {
         localStorage.setItem('theme', updates.preferences.theme);
       }
-      
+  
       setSettings(newSettings);
       toast({
         title: "Success",
@@ -489,7 +510,7 @@ export default function SettingsPage() {
     } catch (error) {
       toast({
         title: "Error",
-        description: "Could not update your settings. Please try again later.",
+        description: error instanceof Error ? error.message : "Could not update your settings. Please try again later.",
         variant: "destructive",
       });
     } finally {
@@ -759,9 +780,11 @@ export default function SettingsPage() {
                       <SelectValue placeholder="Select currency" />
                     </SelectTrigger>
                     <SelectContent className='bg-white'>
+                      <SelectItem value="INR">INR (₹)</SelectItem>
                       <SelectItem value="USD">USD ($)</SelectItem>
                       <SelectItem value="EUR">EUR (€)</SelectItem>
                       <SelectItem value="GBP">GBP (£)</SelectItem>
+
                     </SelectContent>
                   </Select>
                 </div>

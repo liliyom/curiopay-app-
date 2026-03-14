@@ -5,8 +5,8 @@ export default function Loading() {
     return (
       <div className="min-h-screen flex flex-col items-center justify-center bg-background text-foreground">
         <div className="flex items-center text-4xl font-bold text-primary mb-8">
-          <Sparkles className="w-8 h-8 mr-2" />
-          CurioPay
+          <img src="/finguide.png" alt="FinGuide" className="h-11 w-11" />
+          FinGuide
         </div>
         
         <div className="relative">

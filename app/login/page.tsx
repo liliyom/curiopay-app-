@@ -84,7 +84,7 @@ export default function LoginForm() {
                 Welcome Back
               </h2>
               <p className="text-muted-foreground">
-                Sign in to continue to CurioPay
+                Sign in to continue to FinGuide
               </p>
             </div>
 

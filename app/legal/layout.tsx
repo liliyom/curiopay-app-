@@ -17,7 +17,7 @@ export default function LegalLayout({
             className="flex items-center gap-2 text-primary hover:text-primary/90 transition-colors"
           >
             <Sparkles className="w-4 h-4" />
-            <span className="font-semibold text-sm">CurioPay</span>
+            <span className="font-semibold text-sm">FinGuide</span>
           </Link>
 
           <nav className="flex items-center gap-2">
@@ -54,7 +54,7 @@ export default function LegalLayout({
             <div className="flex items-center gap-2">
               <Sparkles className="w-3 h-3 text-primary" />
               <p className="text-xs text-muted-foreground">
-                © 2024 CurioPay
+                © 2024 FinGuide
               </p>
             </div>
             <div className="flex items-center gap-4">

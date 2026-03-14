@@ -70,12 +70,18 @@ export async function PUT(req: Request) {
     }
 
     const data = await req.json();
+    console.log("Received payload:", data); // Log the received payload
 
     // Validate data
     if (!data.preferences || typeof data.preferences !== 'object') {
       return NextResponse.json({ error: 'Invalid preferences data' }, { status: 400 });
     }
-    
+
+    // Validate monthlyBudget
+    if (data.preferences.monthlyBudget !== undefined && isNaN(data.preferences.monthlyBudget)) {
+      return NextResponse.json({ error: 'Invalid monthly budget value' }, { status: 400 });
+    }
+
     const user = await prisma.user.findUniqueOrThrow({
       where: { email: session.user.email }
     });

@@ -77,7 +77,7 @@ export function AppSidebar() {
       <SidebarContent>
         <SidebarGroup>
             <SidebarGroupLabel >
-              <h1>CurioPay</h1>
+              <h1>FinGuide</h1>
             </SidebarGroupLabel>
           <SidebarGroupContent>
             <SidebarMenu>

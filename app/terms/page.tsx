@@ -20,7 +20,7 @@ export default function TermsOfService() {
         <AlertTitle className="text-sm font-medium">Important Notice</AlertTitle>
         <AlertDescription className="mt-2 text-sm">
           <p className="mb-3">
-            By using CurioPay, you agree to these terms. For actual usage, we strongly recommend local deployment to maintain control over your financial data.
+            By using FinGuide, you agree to these terms. For actual usage, we strongly recommend local deployment to maintain control over your financial data.
           </p>
           <div className="flex flex-wrap gap-2">
             <Link href="https://github.com/adhamafis/curiopay#installation">
@@ -37,7 +37,7 @@ export default function TermsOfService() {
           <CardContent className="p-4 space-y-2">
             <h2 className="text-lg font-semibold tracking-tight">Acceptance of Terms</h2>
             <p className="text-sm leading-relaxed text-muted-foreground">
-              By using CurioPay, you agree to these Terms of Service. If you disagree with any part of these terms, you should not use the application.
+              By using FinGuide, you agree to these Terms of Service. If you disagree with any part of these terms, you should not use the application.
             </p>
           </CardContent>
         </Card>
@@ -46,7 +46,7 @@ export default function TermsOfService() {
           <CardContent className="p-4 space-y-2">
             <h2 className="text-lg font-semibold tracking-tight">Description of Service</h2>
             <p className="text-sm leading-relaxed text-muted-foreground mb-2">
-              CurioPay is an open-source budget tracking application that provides:
+              FinGuide is an open-source budget tracking application that provides:
             </p>
             <ul className="list-disc pl-5 space-y-1 text-sm text-muted-foreground">
               <li>Financial tracking and management tools</li>
@@ -73,7 +73,7 @@ export default function TermsOfService() {
           <CardContent className="p-4 space-y-2">
             <h2 className="text-lg font-semibold tracking-tight">Intellectual Property</h2>
             <p className="text-sm leading-relaxed text-muted-foreground">
-              CurioPay is open-source software released under the MIT License. You may modify and distribute the software according to the license terms.
+              Fineguide is open-source software released under the MIT License. You may modify and distribute the software according to the license terms.
             </p>
           </CardContent>
         </Card>

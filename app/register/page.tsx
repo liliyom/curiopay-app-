@@ -147,7 +147,7 @@ export default function SignupForm() {
                 Create Your Account
               </h2>
               <p className="text-muted-foreground">
-                Join CurioPay to start managing your finances
+                Join FinGuide to start managing your finances
               </p>
             </div>
 
@@ -241,7 +241,7 @@ export default function SignupForm() {
                       htmlFor="terms"
                       className="text-sm text-muted-foreground leading-relaxed"
                     >
-                      By creating an account, I agree to CurioPay's{" "}
+                      By creating an account, I agree to FinGuide's{" "}
                       <Link href="/terms" className="text-primary hover:text-primary/90 underline">
                         Terms of Service
                       </Link>

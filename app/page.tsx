@@ -48,8 +48,8 @@ const benefits = [
 
 const faqs = [
   {
-    question: "What makes CurioPay different?",
-    answer: "CurioPay combines modern budget tracking with AI-powered insights through Local Language Model (LLM) providers. It's completely open-source, privacy-focused, and offers local deployment options."
+    question: "What makes FinGuide different?",
+    answer: "FinGuide combines modern budget tracking with AI-powered insights through Local Language Model (LLM) providers. It's completely open-source, privacy-focused, and offers local deployment options."
   },
   {
     question: "Which LLM providers are supported?",
@@ -57,7 +57,7 @@ const faqs = [
   },
   {
     question: "Can I deploy it locally?",
-    answer: "Yes! CurioPay is designed for easy local deployment. We provide a setup script that automates the installation process, requiring just Node.js, npm, Docker."
+    answer: "Yes! FinGuide is designed for easy local deployment. We provide a setup script that automates the installation process, requiring just Node.js, npm, Docker."
   },
   {
     question: "How can I contribute?",
@@ -91,9 +91,9 @@ export default function Home() {
               className="flex items-center"
               whileHover={{ scale: 1.05 }}
             >
-              <Sparkles className="w-5 h-5 sm:w-6 sm:h-6 text-primary mr-2" />
+              <img src="/finguide.png" alt="FinGuide" className="h-11 w-11" />
               <h1 className="text-xl sm:text-2xl font-bold text-primary">
-                CurioPay
+                FinGuide
               </h1>
             </motion.div>
           </Link>
@@ -102,23 +102,8 @@ export default function Home() {
             animate={{ opacity: 1, x: 0 }}
             className="flex gap-2 sm:gap-4 items-center"
           >
-            <motion.a
-              href="https://github.com/adhamafis/curiopay"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="hidden sm:flex items-center gap-2 px-4 py-2 rounded-md bg-secondary hover:bg-secondary/80 transition-colors"
-              whileHover={{ scale: 1.05 }}
-            >
-              <GitHubLogoIcon className="w-5 h-5" />
-              <span className="text-secondary-foreground">Star on GitHub</span>
-            </motion.a>
-            <Link href="/login">
-              <motion.div whileHover={{ scale: 1.05 }}>
-                <Button variant="ghost" className="text-sm sm:text-base">
-                  Login
-                </Button>
-              </motion.div>
-            </Link>
+            
+            
             <Link href="/register">
               <motion.div whileHover={{ scale: 1.05 }}>
                 <Button className="text-sm sm:text-base bg-primary hover:bg-primary/90 text-primary-foreground shadow-lg">
@@ -159,8 +144,8 @@ export default function Home() {
             />
             <div className="relative">
               <h1 className="text-4xl sm:text-5xl md:text-7xl font-bold text-foreground">
-                100% Free & <br />
-                <span className="text-primary">Open Source</span>
+              Budgeting &<br />
+                <span className="text-primary"> Finance Coordinator</span>
               </h1>
             </div>
           </motion.div>
@@ -208,19 +193,7 @@ export default function Home() {
                 </Button>
               </motion.div>
             </Link>
-            <a 
-              href="https://github.com/adhamafis/curiopay"
-              target="_blank"
-              rel="noopener noreferrer" 
-              className="w-full sm:w-auto"
-            >
-              <motion.div whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }}>
-                <Button size="lg" variant="outline" className="w-full sm:w-auto text-lg px-8 py-6 border-2 hover:bg-secondary/50">
-                  <GitHubLogoIcon className="w-5 h-5 inline-block mr-2" />
-                  View on GitHub
-                </Button>
-              </motion.div>
-            </a>
+            
           </motion.div>
         </div>
       </section>
@@ -246,7 +219,7 @@ export default function Home() {
           </motion.div>
           <div className="text-center mt-6">
             <p className="text-sm text-muted-foreground">
-              Watch how CurioPay helps you manage your finances with AI-powered insights
+              Watch how FinGuide helps you manage your finances with AI-powered insights
             </p>
           </div>
         </div>
@@ -430,7 +403,7 @@ export default function Home() {
             className="text-center mb-12 sm:mb-16"
           >
             <h2 className="text-3xl sm:text-4xl font-bold text-foreground mb-3 sm:mb-4">
-              Why CurioPay?
+              Why FinGuide?
             </h2>
             <p className="text-lg sm:text-xl text-muted-foreground">Built with privacy, flexibility, and community in mind</p>
           </motion.div>
@@ -482,7 +455,7 @@ export default function Home() {
             <h2 className="text-3xl sm:text-4xl font-bold text-foreground mb-3 sm:mb-4">
               Frequently Asked Questions
             </h2>
-            <p className="text-lg sm:text-xl text-muted-foreground">Everything you need to know about CurioPay</p>
+            <p className="text-lg sm:text-xl text-muted-foreground">Everything you need to know about FinGuide</p>
           </motion.div>
           <Accordion type="single" collapsible className="w-full">
             {faqs.map((faq, index) => (
@@ -511,7 +484,7 @@ export default function Home() {
             className="space-y-6 sm:space-y-8"
           >
             <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-primary-foreground">
-              Join Our Open Source Community
+              Join Our FinGuide Community
             </h2>
             <p className="text-xl sm:text-2xl text-primary-foreground/80 max-w-2xl mx-auto px-4 sm:px-0">
               Help us build the future of privacy-focused financial management
@@ -522,13 +495,7 @@ export default function Home() {
               transition={{ delay: 0.2 }}
               className="flex flex-col sm:flex-row gap-6 justify-center pt-8"
             >
-              <Link href="/register" className="w-full sm:w-auto">
-                <motion.div whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }}>
-                  <Button size="lg" className="w-full sm:w-auto bg-background hover:bg-background/90 text-primary text-lg px-8 py-6 shadow-xl">
-                    Get Started <ArrowRight className="w-5 h-5 inline-block ml-2" />
-                  </Button>
-                </motion.div>
-              </Link>
+              
             </motion.div>
           </motion.div>
         </div>
@@ -543,7 +510,7 @@ export default function Home() {
               animate={{ opacity: 1 }}
               className="flex items-center gap-2"
             >
-              <Sparkles className="w-4 h-4 sm:w-5 sm:h-5 text-primary" />
+              <img src="/finguide.png" alt="FinGuide" className="h-11 w-11" />
               <p className="text-muted-foreground text-xs sm:text-sm">
                 © 2025 Adham Said. All rights reserved.
               </p>
@@ -562,20 +529,11 @@ export default function Home() {
             </div>
 
             <p className="text-xs text-center text-muted-foreground max-w-2xl">
-              CurioPay is provided "as is" without warranty. Not a substitute for professional financial advice. 
-              By using CurioPay, you agree to our Terms of Service and Privacy Policy. The demo environment should NOT be used for real financial data - please deploy locally for actual use.
+              FinGuide is provided "as is" without warranty. Not a substitute for professional financial advice. 
+              By using FinGuide, you agree to our Terms of Service and Privacy Policy. The demo environment should NOT be used for real financial data - please deploy locally for actual use.
             </p>
 
-            <motion.a
-              href="https://github.com/adhamafis/curiopay"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-muted-foreground hover:text-primary transition-colors"
-              whileHover={{ scale: 1.1, rotate: 360 }}
-              transition={{ duration: 0.5 }}
-            >
-              <GitHubLogoIcon className="w-5 h-5 sm:w-6 sm:h-6" />
-            </motion.a>
+            
           </div>
         </div>
       </footer>

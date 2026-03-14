@@ -29,7 +29,7 @@ export async function sendBudgetAlert(userEmail: string, spent: number, budget: 
   await transporter.sendMail({
     from: process.env.SMTP_FROM,
     to: userEmail,
-    subject: 'Budget Alert - CurioPay',
+    subject: 'Budget Alert - FinGuide',
     html: `
       <!DOCTYPE html>
       <html>
@@ -119,7 +119,7 @@ export async function sendPasswordResetEmail(userEmail: string, resetToken: stri
   await transporter.sendMail({
     from: process.env.SMTP_FROM,
     to: userEmail,
-    subject: 'Reset Your Password - CurioPay',
+    subject: 'Reset Your Password - FinGuide',
     html: `
       <!DOCTYPE html>
       <html>
@@ -184,7 +184,7 @@ export async function sendDataExport(userEmail: string, zipBuffer: Buffer) {
   await transporter.sendMail({
     from: process.env.SMTP_FROM,
     to: userEmail,
-    subject: 'Your CurioPay Data Export',
+    subject: 'Your FinGuide Data Export',
     html: `
       <!DOCTYPE html>
       <html>
@@ -233,7 +233,7 @@ export async function sendDataExport(userEmail: string, zipBuffer: Buffer) {
       </html>
     `,
     attachments: [{
-      filename: `curiopay-export-${new Date().toISOString().split('T')[0]}.zip`,
+      filename: `FinGuide export-${new Date().toISOString().split('T')[0]}.zip`,
       content: zipBuffer
     }]
   });
@@ -245,7 +245,7 @@ export async function sendVerificationEmail(userEmail: string, token: string) {
   await transporter.sendMail({
     from: process.env.SMTP_FROM,
     to: userEmail,
-    subject: 'Verify Your Email - CurioPay',
+    subject: 'Verify Your Email - FinGuide',
     html: `
       <!DOCTYPE html>
       <html>

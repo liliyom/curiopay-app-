@@ -241,7 +241,7 @@ export default function ChatPage() {
                   <Sparkles className="w-5 h-5 text-primary animate-pulse" />
                 </div>
                 <div>
-                  <h2 className="text-xl font-semibold">Curio</h2>
+                  <h2 className="text-xl font-semibold">FinGuide</h2>
                   <p className="text-sm text-muted-foreground">
                     Your AI Financial Assistant
                   </p>
@@ -277,7 +277,7 @@ export default function ChatPage() {
             ) : messages.length === 0 ? (
               <div className="text-center text-muted-foreground py-8 px-4">
                 <Bot className="w-12 h-12 mx-auto mb-4 opacity-50" />
-                <h3 className="text-lg font-medium mb-2">Welcome to Curio!</h3>
+                <h3 className="text-lg font-medium mb-2">Welcome to FinGuide!</h3>
                 <p className="text-sm max-w-md mx-auto">
                   I'm here to help you understand your finances better. Ask me anything about your spending, budgets, or financial goals.
                 </p>
@@ -379,7 +379,7 @@ export default function ChatPage() {
           <DialogHeader>
             <DialogTitle>Chat Settings</DialogTitle>
             <DialogDescription>
-              Customize how Curio behaves and responds to your messages.
+              Customize how FinGuide behaves and responds to your messages.
             </DialogDescription>
           </DialogHeader>
           <div className="space-y-4 py-4">
@@ -392,7 +392,7 @@ export default function ChatPage() {
                 className="h-[200px] font-mono text-sm"
               />
               <p className="text-sm text-muted-foreground">
-                This prompt defines how Curio behaves and responds to your messages.
+                This prompt defines how FinGuide behaves and responds to your messages.
               </p>
             </div>
           </div>
